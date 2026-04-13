@@ -1,0 +1,25 @@
+{
+  "name": "giveaway-boat",
+  "version": "1.0.0",
+  "description": "dc",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maliashther-byte/Giveaway-boat.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/maliashther-byte/Giveaway-boat/issues"
+  },
+  "homepage": "https://github.com/maliashther-byte/Giveaway-boat#readme",
+  "dependencies": {
+    "discord.js": "^14.26.2",
+    "ms": "^2.1.3"
+  }
+}
